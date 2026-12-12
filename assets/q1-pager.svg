@@ -1,0 +1,21 @@
+<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">
+<rect width="640" height="420" fill="#4a4036"/>
+<rect x="90" y="24" width="460" height="372" fill="#f4efe1" stroke="#c9bfa5"/>
+<rect x="90" y="24" width="22" height="372" fill="#2f4a3a"/>
+<g stroke="#c4cfdc" stroke-width="1">
+<line x1="125" y1="90" x2="535" y2="90"/><line x1="125" y1="130" x2="535" y2="130"/><line x1="125" y1="170" x2="535" y2="170"/>
+<line x1="125" y1="210" x2="535" y2="210"/><line x1="125" y1="250" x2="535" y2="250"/><line x1="125" y1="290" x2="535" y2="290"/>
+<line x1="125" y1="330" x2="535" y2="330"/><line x1="125" y1="370" x2="535" y2="370"/></g>
+<g font-family="KaiTi, STKaiti, serif" fill="#7d7a70" font-size="15">
+<text x="132" y="82">4.3　教育局机房UPS告警，换电池两块。</text>
+<text x="132" y="122">4.4　下午 七中联络线测试正常。</text>
+</g>
+<g font-family="KaiTi, STKaiti, serif" fill="#1f2d5c" font-size="22">
+<text x="132" y="202">2000年4月4日　晚8:10</text>
+<text x="132" y="242">嘉嘉最后一条传呼：3132636459。</text>
+<text x="132" y="282">回了电话，机房没人接。</text>
+</g>
+<g font-family="KaiTi, STKaiti, serif" fill="#7d7a70" font-size="15">
+<text x="132" y="362">4.5　（空白）</text>
+</g>
+</svg>

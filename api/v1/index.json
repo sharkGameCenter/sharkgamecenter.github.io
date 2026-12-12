@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "albums": [
+    {
+      "id": "album-f4a70655-491e-4f38-9583-b1931e1800bb",
+      "title": "千年虫1：梧桐树下",
+      "count": 6,
+      "url": "album/album-f4a70655-491e-4f38-9583-b1931e1800bb.html"
+    },
+    {
+      "id": "q2-memories",
+      "title": "千年虫2：未寄出的明天",
+      "count": 6,
+      "url": "album/q2-memories.html"
+    }
+  ],
+  "games": [
+    {
+      "id": "q1",
+      "title": "千年虫 1：梧桐树下",
+      "url": "games/q1.html"
+    },
+    {
+      "id": "q2",
+      "title": "千年虫 2：未寄出的明天",
+      "url": "games/q2.html"
+    },
+    {
+      "id": "q3",
+      "title": "千年虫 3：春山不语",
+      "url": "games/q3.html"
+    },
+    {
+      "id": "huangdaogong",
+      "title": "黄道宫",
+      "url": "games/huangdaogong.html"
+    }
+  ],
+  "sections": [
+    {
+      "id": "people",
+      "game": "q1",
+      "title": "人物小传",
+      "url": "library/q1/people.html"
+    },
+    {
+      "id": "people",
+      "game": "q2",
+      "title": "人物小传",
+      "url": "library/q2/people.html"
+    },
+    {
+      "id": "music",
+      "game": "q2",
+      "title": "音乐与原声",
+      "url": "library/q2/music.html"
+    },
+    {
+      "id": "names",
+      "game": "q1",
+      "title": "名字与网名",
+      "url": "library/q1/names.html"
+    },
+    {
+      "id": "eggs",
+      "game": "q1",
+      "title": "彩蛋分享",
+      "url": "library/q1/eggs.html"
+    },
+    {
+      "id": "music",
+      "game": "q1",
+      "title": "音乐与原声",
+      "url": "library/q1/music.html"
+    },
+    {
+      "id": "section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5",
+      "game": "q1",
+      "title": "林晚的诗歌",
+      "url": "library/q1/section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5.html"
+    }
+  ],
+  "articles": [
+    {
+      "id": "school",
+      "game": "q1",
+      "type": "journal",
+      "section": "",
+      "title": "那些学校里的事的灵感",
+      "summary": "写第一部的时候，我先想起来的是以前的机房。",
+      "url": "journal/school.html"
+    },
+    {
+      "id": "q1-hidden-mail",
+      "game": "q1",
+      "type": "game",
+      "section": "eggs",
+      "title": "隐藏结局之后，嘉的收件箱多了一封信",
+      "summary": "",
+      "url": "read/q1-hidden-mail.html"
+    },
+    {
+      "id": "q1-name-lin-wan",
+      "game": "q1",
+      "type": "game",
+      "section": "names",
+      "title": "林晚为什么叫「晚风」",
+      "summary": "",
+      "url": "read/q1-name-lin-wan.html"
+    },
+    {
+      "id": "q1-poem-01",
+      "game": "q1",
+      "type": "game",
+      "section": "section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5",
+      "title": "《灯》：悄悄留意一个人",
+      "summary": "",
+      "url": "read/q1-poem-01.html"
+    },
+    {
+      "id": "q1-song-wanfeng",
+      "game": "q1",
+      "type": "game",
+      "section": "music",
+      "title": "《晚风明天见》：我们以为还有很多个明天",
+      "summary": "",
+      "url": "read/q1-song-wanfeng.html"
+    },
+    {
+      "id": "q2-creation-friendship",
+      "game": "q2",
+      "type": "journal",
+      "section": "",
+      "title": "那些曾经约好再见的人",
+      "summary": "读书时，以为今天没聊完的话，明天还可以接着聊。",
+      "url": "journal/q2-creation-friendship.html"
+    },
+    {
+      "id": "q2-profile-meng",
+      "game": "q2",
+      "type": "game",
+      "section": "people",
+      "title": "孟凡（凡人）",
+      "summary": "1986.03.12—2010.01.01｜汽修学徒，除虫小队的副队长。盼了许多年，想拥有一个可以请朋友来吃饭的家。",
+      "url": "read/q2-profile-meng.html"
+    },
+    {
+      "id": "q2-song-wait",
+      "game": "q2",
+      "type": "game",
+      "section": "music",
+      "title": "《换我等你》：这一次，我先到",
+      "summary": "从十三岁的约定，到四十岁迟来的回应。",
+      "url": "read/q2-song-wait.html"
+    },
+    {
+      "id": "q1-name-xu-jia",
+      "game": "q1",
+      "type": "game",
+      "section": "names",
+      "title": "许嘉的「嘉」和论坛上的 jia",
+      "summary": "",
+      "url": "read/q1-name-xu-jia.html"
+    },
+    {
+      "id": "q1-poem-02",
+      "game": "q1",
+      "type": "game",
+      "section": "section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5",
+      "title": "《落叶》：来到一座新的城",
+      "summary": "",
+      "url": "read/q1-poem-02.html"
+    },
+    {
+      "id": "q2-profile-chuan",
+      "game": "q2",
+      "type": "game",
+      "section": "people",
+      "title": "赵小川（铅笔）",
+      "summary": "1986.11.03—2004.01.01｜热爱天文、亲手制作望舒号的少年。与朋友约好，四十岁那年仍在楼顶相见。",
+      "url": "read/q2-profile-chuan.html"
+    },
+    {
+      "id": "q1-name-song",
+      "game": "q1",
+      "type": "game",
+      "section": "names",
+      "title": "宋知远给自己取名「远方」",
+      "summary": "",
+      "url": "read/q1-name-song.html"
+    },
+    {
+      "id": "q1-poem-03",
+      "game": "q1",
+      "type": "game",
+      "section": "section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5",
+      "title": "《五月》：无处安放的委屈",
+      "summary": "",
+      "url": "read/q1-poem-03.html"
+    },
+    {
+      "id": "q2-profile-yiming",
+      "game": "q2",
+      "type": "game",
+      "section": "people",
+      "title": "陈一鸣（一鸣惊人）",
+      "summary": "1986.05.04 出生｜除虫小队的队长，从爱拍录像的孩子变成了影像公司的老板。",
+      "url": "read/q2-profile-yiming.html"
+    },
+    {
+      "id": "q1-name-he-man",
+      "game": "q1",
+      "type": "game",
+      "section": "names",
+      "title": "何蔓和她的网名「青蔓」",
+      "summary": "",
+      "url": "read/q1-name-he-man.html"
+    },
+    {
+      "id": "q1-poem-04",
+      "game": "q1",
+      "type": "game",
+      "section": "section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5",
+      "title": "《夏至》：她还在期待明天",
+      "summary": "",
+      "url": "read/q1-poem-04.html"
+    },
+    {
+      "id": "q2-profile-mile",
+      "game": "q2",
+      "type": "game",
+      "section": "people",
+      "title": "米乐（米老鼠）",
+      "summary": "1986.06.01 出生｜曾约定一个都不能少的小女孩，长大后成为小学老师，替朋友保管铁盒十七年。",
+      "url": "read/q2-profile-mile.html"
+    },
+    {
+      "id": "q1-poem-05",
+      "game": "q1",
+      "type": "game",
+      "section": "section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5",
+      "title": "《字根》：有人认真念过我的名字",
+      "summary": "",
+      "url": "read/q1-poem-05.html"
+    },
+    {
+      "id": "q1-profile-lin",
+      "game": "q1",
+      "type": "game",
+      "section": "people",
+      "title": "林晚（晚风）",
+      "summary": "1982.10.03—1999.06.21｜在梧城度过最后一个学年的转学生，喜欢写诗、画画和黄昏。",
+      "url": "read/q1-profile-lin.html"
+    },
+    {
+      "id": "q2-profile-bailu",
+      "game": "q2",
+      "type": "game",
+      "section": "people",
+      "title": "白露（白露为霜）",
+      "summary": "1986.09.08 出生｜从小立志当医生，后来成为急诊科医生，始终记得少年宫门前的那几秒。",
+      "url": "read/q2-profile-bailu.html"
+    },
+    {
+      "id": "q1-poem-06",
+      "game": "q1",
+      "type": "game",
+      "section": "section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5",
+      "title": "《水塔》：希望有人看见我",
+      "summary": "",
+      "url": "read/q1-poem-06.html"
+    },
+    {
+      "id": "q1-profile-jia",
+      "game": "q1",
+      "type": "game",
+      "section": "people",
+      "title": "许嘉（嘉）",
+      "summary": "1981.12.03—2000.04.04｜梧桐树下的创办者，一直想守住林晚留下的文字。",
+      "url": "read/q1-profile-jia.html"
+    },
+    {
+      "id": "q1-wanjia",
+      "game": "q1",
+      "type": "game",
+      "section": "names",
+      "title": "南京有家川菜馆叫「晚嘉」",
+      "summary": "",
+      "url": "read/q1-wanjia.html"
+    },
+    {
+      "id": "q2-profile-wang",
+      "game": "q2",
+      "type": "game",
+      "section": "people",
+      "title": "王秀英",
+      "summary": "1958.05.23—2027.01.14｜孟凡的母亲。儿子失踪十七年，她每月都替他交手机费。",
+      "url": "read/q2-profile-wang.html"
+    },
+    {
+      "id": "q1-poem-07",
+      "game": "q1",
+      "type": "game",
+      "section": "section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5",
+      "title": "《橡皮》：有人愿意分给我一半",
+      "summary": "",
+      "url": "read/q1-poem-07.html"
+    },
+    {
+      "id": "q1-profile-song",
+      "game": "q1",
+      "type": "game",
+      "section": "people",
+      "title": "宋知远（远方）",
+      "summary": "1982.03.08—2000.02.14｜成绩优异、向往北京的班长，却始终难以直面自己的过错。",
+      "url": "read/q1-profile-song.html"
+    },
+    {
+      "id": "q2-profile-zhou",
+      "game": "q2",
+      "type": "game",
+      "section": "people",
+      "title": "周桂芝",
+      "summary": "1960年出生｜赵小川的母亲，赵记早点的主人，每年元旦给儿子留一碗豆浆。",
+      "url": "read/q2-profile-zhou.html"
+    },
+    {
+      "id": "q1-poem-08",
+      "game": "q1",
+      "type": "game",
+      "section": "section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5",
+      "title": "《冰面》：热闹与寂静之间",
+      "summary": "",
+      "url": "read/q1-poem-08.html"
+    },
+    {
+      "id": "q1-profile-he",
+      "game": "q1",
+      "type": "game",
+      "section": "people",
+      "title": "何蔓（青蔓）",
+      "summary": "1982.09.16 出生｜林晚最亲近的朋友，后来重返母校，成为教导主任。",
+      "url": "read/q1-profile-he.html"
+    },
+    {
+      "id": "q2-profile-lijing",
+      "game": "q2",
+      "type": "game",
+      "section": "people",
+      "title": "李静",
+      "summary": "从梧城七中广播站走出来的朗诵老师，后成为《梧城夜话》主持人。",
+      "url": "read/q2-profile-lijing.html"
+    },
+    {
+      "id": "q1-poem-09",
+      "game": "q1",
+      "type": "game",
+      "section": "section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5",
+      "title": "《第一节课之前》：只被看见一会儿也好",
+      "summary": "",
+      "url": "read/q1-poem-09.html"
+    },
+    {
+      "id": "q1-profile-zhou",
+      "game": "q1",
+      "type": "game",
+      "section": "people",
+      "title": "周婷（婷婷）",
+      "summary": "1982.07.07—2000.01.01｜喜欢唱歌、渴望被喜欢的文艺委员，期待着毕业以前的最后一次跨年晚会。",
+      "url": "read/q1-profile-zhou.html"
+    },
+    {
+      "id": "q2-profile-xuning",
+      "game": "q2",
+      "type": "game",
+      "section": "people",
+      "title": "许宁（小六）",
+      "summary": "许嘉的妹妹，也是少年宫那群孩子口中的小六。成年后，她替哥哥赴了一场迟来的约。",
+      "url": "read/q2-profile-xuning.html"
+    },
+    {
+      "id": "q1-poem-10",
+      "game": "q1",
+      "type": "game",
+      "section": "section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5",
+      "title": "《修电脑的人》：一次借来的父女时光",
+      "summary": "",
+      "url": "read/q1-poem-10.html"
+    },
+    {
+      "id": "q1-profile-su",
+      "game": "q1",
+      "type": "game",
+      "section": "people",
+      "title": "苏芮（小芮）",
+      "summary": "1982.04.20—2000.03.20｜校广播站的播音员，从小心翼翼地跟随别人到试图说出自己的心里话。",
+      "url": "read/q1-profile-su.html"
+    },
+    {
+      "id": "q2-profile-xujia",
+      "game": "q2",
+      "type": "game",
+      "section": "people",
+      "title": "许嘉",
+      "summary": "1981.12.03—2000.04.04｜除虫小队的计算机兴趣班老师，也是第六张软盘最初的主人。",
+      "url": "read/q2-profile-xujia.html"
+    },
+    {
+      "id": "q1-poem-11",
+      "game": "q1",
+      "type": "game",
+      "section": "section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5",
+      "title": "《光标》：欲言又止的心事",
+      "summary": "",
+      "url": "read/q1-poem-11.html"
+    },
+    {
+      "id": "q1-profile-han",
+      "game": "q1",
+      "type": "game",
+      "section": "people",
+      "title": "韩立",
+      "summary": "1955—2019｜七中的计算机教师，林晚不能公开相认的父亲。",
+      "url": "read/q1-profile-han.html"
+    },
+    {
+      "id": "q2-profile-duan",
+      "game": "q2",
+      "type": "game",
+      "section": "people",
+      "title": "段明川",
+      "summary": "退休刑警，先后经办七中旧案、少年宫火灾与孟凡失踪的调查。",
+      "url": "read/q2-profile-duan.html"
+    },
+    {
+      "id": "q1-poem-12",
+      "game": "q1",
+      "type": "game",
+      "section": "section-6a2ef49c-94e2-4333-a9fd-ec31216f13e5",
+      "title": "《第七盏》：终究想等到一声回家吃饭",
+      "summary": "",
+      "url": "read/q1-poem-12.html"
+    },
+    {
+      "id": "q1-profile-ning",
+      "game": "q1",
+      "type": "game",
+      "section": "people",
+      "title": "许宁",
+      "summary": "1990年出生｜许嘉的妹妹，长大后成为平面设计师，也重新走近哥哥留在二十六年前的生活。",
+      "url": "read/q1-profile-ning.html"
+    },
+    {
+      "id": "q2-profile-chen",
+      "game": "q2",
+      "type": "game",
+      "section": "people",
+      "title": "陈建国",
+      "summary": "1958年出生｜陈一鸣的父亲，建国建工董事长。",
+      "url": "read/q2-profile-chen.html"
+    },
+    {
+      "id": "q2-profile-feng",
+      "game": "q2",
+      "type": "game",
+      "section": "people",
+      "title": "冯振邦",
+      "summary": "1950年出生｜梧城少年宫原主任，曾主持千禧年的封盒仪式。",
+      "url": "read/q2-profile-feng.html"
+    }
+  ],
+  "timeline": {
+    "url": "timeline.html",
+    "entries": 4
+  },
+  "announcements": {
+    "url": "announcements.html",
+    "entries": 1
+  }
+}

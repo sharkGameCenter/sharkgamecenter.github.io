@@ -1,0 +1,102 @@
+{
+  "version": "mxjpdh9f",
+  "albums": [
+    {
+      "id": "album-f4a70655-491e-4f38-9583-b1931e1800bb",
+      "name": "千年虫1：梧桐树下",
+      "photos": 6
+    },
+    {
+      "id": "q2-memories",
+      "name": "千年虫2：未寄出的明天",
+      "photos": 6
+    }
+  ],
+  "playlist": [
+    {
+      "id": "song-c66c342f-fdc9-4120-a327-14a86e65ff27",
+      "title": "晚风明天见",
+      "file": "music_song-c66c342f-fdc9-4120-a327-14a86e65ff27.mp3"
+    },
+    {
+      "id": "song-e6097ef1-b9ba-42e0-b738-eca20d5494d5",
+      "title": "换我等你",
+      "file": "music_song-e6097ef1-b9ba-42e0-b738-eca20d5494d5.mp3"
+    },
+    {
+      "id": "song-afe03702-a230-4f5f-9262-4f97af66c508",
+      "title": "春山有回音",
+      "file": "music_song-afe03702-a230-4f5f-9262-4f97af66c508.mp3"
+    },
+    {
+      "id": "qnc-series-shore-remembers",
+      "title": "岸还记得浪",
+      "file": "qnc-series-shore-remembers.mp3"
+    },
+    {
+      "id": "qnc3-wait-until-midnight",
+      "title": "等你到零点",
+      "file": "qnc3-wait-until-midnight.mp3"
+    },
+    {
+      "id": "qnc3-below-zero",
+      "title": "零度以下",
+      "file": "qnc3-below-zero.mp3"
+    }
+  ],
+  "articles": 43,
+  "timeline": [
+    {
+      "id": "q1",
+      "title": "千年虫 1：梧桐树下",
+      "stage": "released",
+      "date": "2026年10月30日",
+      "note": "",
+      "game": "q1",
+      "status": "published",
+      "order": 0
+    },
+    {
+      "id": "q2",
+      "title": "千年虫 2：未寄出的明天",
+      "stage": "released",
+      "date": "2026年11月27日",
+      "note": "",
+      "game": "q2",
+      "status": "published",
+      "order": 1
+    },
+    {
+      "id": "q3",
+      "title": "千年虫 3：春山不语",
+      "stage": "dev",
+      "date": "",
+      "note": "",
+      "game": "q3",
+      "status": "published",
+      "order": 2
+    },
+    {
+      "id": "huangdaogong",
+      "title": "黄道宫",
+      "stage": "released",
+      "date": "2026年12月10日",
+      "note": "已在幻光文游发布。",
+      "game": "huangdaogong",
+      "status": "published",
+      "order": 3
+    }
+  ],
+  "announcements": [
+    {
+      "id": "announcement-08f825ea-4a16-4654-83e4-b2357a040cbe",
+      "title": "启航 | 建站",
+      "date": "2026年11月28日",
+      "body": "大家好，这里是 shark 的游戏空间「旧日回声」。以后会在这里分享一些游戏创作相关的内容，包括新作进度、版本更新、创作过程中的一些零零碎碎。\n\n感谢每一位玩过我的游戏、给我留言、提出建议的朋友。很高兴能通过游戏认识大家，也希望以后还能和大家分享更多有意思的故事。\n\n那么，就从这里开始吧。愿那些平凡日子里的小事，也能在多年以后留下回声。",
+      "links": [],
+      "pinned": false,
+      "status": "published",
+      "order": -10
+    }
+  ]
+}
