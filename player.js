@@ -523,7 +523,7 @@ const StudioComments=(()=>{
   const nameStorage='shark-studio.comments.name.v1';
   const keyPattern=/^[a-f0-9]{64}$/;
   const PAGE_SIZE=10;
-  let stopInbox=()=>{},stopNameSync=()=>{};
+  let stopPopular=()=>{},stopInbox=()=>{},stopNameSync=()=>{};
   function savedName(){try{return localStorage.getItem(nameStorage)||'';}catch{return '';}}
   function rememberName(value){try{localStorage.setItem(nameStorage,value);}catch{}}
 
@@ -692,6 +692,10 @@ const StudioComments=(()=>{
       try{
         const result=await api(method,{action:'likes'});
         if(!Number.isSafeInteger(result.count)||result.count<0||typeof result.liked!=='boolean')throw Error('点赞服务尚未就绪。');
+        if(method!=='GET'){
+          try{localStorage.setItem('shark-studio.popular.changed',String(Date.now()));}catch{}
+          window.dispatchEvent(new Event('studio-popular-change'));
+        }
         if(!panel.isConnected)return;
         ready=true;liked=result.liked;
         button.setAttribute('aria-pressed',String(liked));
@@ -712,22 +716,35 @@ const StudioComments=(()=>{
     const list=panel.querySelector('[data-popular-list]'),status=panel.querySelector('[data-popular-status]');
     if(!api){status.textContent='联网后可查看热门排行。';return;}
     const titles=new Map([...(catalog?.articles||[]).map(a=>[Studio.articlePath(a),a.title]),...(catalog?.announcements||[]).map(a=>[Studio.announcementPath(a),a.title])]);
-    api('GET',{action:'popular'}).then(result=>{
-      if(!panel.isConnected)return;
-      if(!Array.isArray(result.pages))throw Error('排行暂不可用');
-      const pages=result.pages.filter(p=>titles.has(p.thread)&&Number.isSafeInteger(p.count)&&p.count>0).slice(0,10);
-      list.replaceChildren(...pages.map((p,i)=>{
-        const li=document.createElement('li'),rank=document.createElement('span'),link=document.createElement('a'),count=document.createElement('span');
-        rank.className='popular-rank';rank.textContent=String(i+1);link.textContent=titles.get(p.thread);link.title=link.textContent;
-        link.href=webBase?new URL(p.thread+'.html',webBase).href:'#/'+p.thread;
-        count.className='popular-count';count.textContent='♥ '+p.count;count.setAttribute('aria-label',p.count+'次点赞');li.append(rank,link,count);return li;
-      }));
-      list.hidden=!pages.length;status.hidden=Boolean(pages.length);status.textContent='还没有文章收到点赞。';
-    }).catch(()=>{if(panel.isConnected)status.textContent='热门排行暂时不可用。';});
+    let sequence=0,timer;
+    const refresh=()=>{
+      if(!panel.isConnected||document.hidden)return;
+      const current=++sequence;
+      api('GET',{action:'popular'}).then(result=>{
+        if(current!==sequence||!panel.isConnected)return;
+        if(!Array.isArray(result.pages))throw Error('排行暂不可用');
+        const pages=result.pages.map(p=>({...p,count:typeof p.count==='string'&&/^[0-9]+$/.test(p.count)?Number(p.count):p.count})).filter(p=>titles.has(p.thread)&&Number.isSafeInteger(p.count)&&p.count>0).slice(0,10);
+        list.replaceChildren(...pages.map((p,i)=>{
+          const li=document.createElement('li'),rank=document.createElement('span'),link=document.createElement('a'),count=document.createElement('span');
+          rank.className='popular-rank';rank.textContent=String(i+1);link.textContent=titles.get(p.thread);link.title=link.textContent;
+          link.href=webBase?new URL(p.thread+'.html',webBase).href:'#/'+p.thread;
+          count.className='popular-count';count.textContent='♥ '+p.count;count.setAttribute('aria-label',p.count+'次点赞');li.append(rank,link,count);return li;
+        }));
+        list.hidden=!pages.length;status.hidden=Boolean(pages.length);status.textContent='还没有文章收到点赞。';
+      }).catch(()=>{if(current===sequence&&panel.isConnected)status.textContent='热门排行暂时不可用。';});
+    };
+    const schedule=()=>{clearTimeout(timer);timer=setTimeout(refresh,100);};
+    const restored=e=>{if(e.persisted)schedule();};
+    const changed=e=>{if(e.key==='shark-studio.popular.changed')schedule();};
+    const events=[[window,'pageshow',restored],[window,'storage',changed],[window,'studio-popular-change',schedule],[document,'visibilitychange',schedule]];
+    for(const [target,type,fn] of events)target.addEventListener(type,fn);
+    stopPopular=()=>{sequence++;clearTimeout(timer);for(const [target,type,fn] of events)target.removeEventListener(type,fn);};
+    refresh();
   }
 
   function mount(settings,webBase,catalog,query=new URLSearchParams()){
     const endpoint=endpointFor(settings,webBase),owner=ownerKey();
+    stopPopular();stopPopular=()=>{};
     mountInbox(catalog,webBase,endpoint,owner);stopNameSync();stopNameSync=()=>{};
     const panel=document.querySelector('[data-comments]');
     if(!panel)return;
