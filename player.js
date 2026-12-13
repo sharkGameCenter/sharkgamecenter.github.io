@@ -588,7 +588,13 @@ const StudioComments=(()=>{
       if(owner)headers['X-Studio-Owner']=owner;
       if(payload!==null)headers['Content-Type']='application/json';
       let response;
-      try{response=await fetch(url,{method,headers,body:payload===null?undefined:JSON.stringify(payload),cache:'no-store',credentials:'omit'});}catch{throw Error('暂时连接失败，请稍后重试。');}
+      const controller=new AbortController();
+      const timer=setTimeout(()=>controller.abort(),25000);
+      try{
+        response=await fetch(url,{method,headers,body:payload===null?undefined:JSON.stringify(payload),cache:'no-store',credentials:'omit',signal:controller.signal});
+      }catch{
+        throw Error(method==='GET'?'评论服务连接超时或网络不可用，请稍后重试。':'未能确认操作结果，请先刷新评论区查看。');
+      }finally{clearTimeout(timer);}
       let data;
       try{data=await response.json();}catch{throw Error('服务暂时不可用，请稍后重试。');}
       if(!response.ok)throw Error(typeof data.error==='string'?data.error:'操作未成功，请稍后重试。');

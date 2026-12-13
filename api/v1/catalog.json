@@ -40,7 +40,7 @@
         "file": "qnc3-below-zero.mp3"
       }
     ],
-    "commentsEndpoint": "https://automatic-wildfowl-d0ch94a37e6e3-1533818985.ap-shanghai.app.tcloudbase.com/shark-studio-comments",
+    "commentsEndpoint": "https://bxxaqioxrayhymydyqvy.supabase.co/functions/v1/shark-studio-comments",
     "spaceTitle": "旧日回声｜shark 的游戏空间",
     "signature": "把那些平凡日子里的小事，留给时间，也留给后来的人。"
   },
