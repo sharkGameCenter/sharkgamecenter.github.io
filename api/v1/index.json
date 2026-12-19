@@ -50,16 +50,40 @@
       "url": "library/q2/people.html"
     },
     {
+      "id": "people",
+      "game": "huangdaogong",
+      "title": "人物小传",
+      "url": "library/huangdaogong/people.html"
+    },
+    {
       "id": "music",
       "game": "q2",
       "title": "音乐与原声",
       "url": "library/q2/music.html"
     },
     {
+      "id": "story",
+      "game": "huangdaogong",
+      "title": "人物解读",
+      "url": "library/huangdaogong/story.html"
+    },
+    {
+      "id": "background",
+      "game": "huangdaogong",
+      "title": "背景知识",
+      "url": "library/huangdaogong/background.html"
+    },
+    {
       "id": "names",
       "game": "q1",
       "title": "名字与网名",
       "url": "library/q1/names.html"
+    },
+    {
+      "id": "music",
+      "game": "huangdaogong",
+      "title": "音乐与原声",
+      "url": "library/huangdaogong/music.html"
     },
     {
       "id": "eggs",
@@ -89,6 +113,42 @@
       "title": "那些学校里的事的灵感",
       "summary": "写第一部的时候，我先想起来的是以前的机房。",
       "url": "journal/school.html"
+    },
+    {
+      "id": "hdg-background-calendar",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "background",
+      "title": "说好了十二宫，怎么多了一个蛇夫座？",
+      "summary": "星盘上的十二个位置都坐满了，蛇夫座从哪儿进来的呢？",
+      "url": "read/hdg-background-calendar.html"
+    },
+    {
+      "id": "hdg-essay-favor",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "story",
+      "title": "受了这么大一份恩情，要怎么还呢？",
+      "summary": "听懂了老邵汇款单上那四个字，射手也讲起了自己这几年的事。",
+      "url": "read/hdg-essay-favor.html"
+    },
+    {
+      "id": "hdg-profile-leo",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "周以安（狮子）",
+      "summary": "霁城的插画师。手术以后，他每年都给一个不知道姓名的人写信，落款始终是「一个受者」。",
+      "url": "read/hdg-profile-leo.html"
+    },
+    {
+      "id": "hdg-sound-heartbeat",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "music",
+      "title": "七十二下，九十六下",
+      "summary": "第一晚接到的那通电话，和结局里最后听到的几声心跳。",
+      "url": "read/hdg-sound-heartbeat.html"
     },
     {
       "id": "q1-hidden-mail",
@@ -154,6 +214,42 @@
       "url": "read/q2-song-wait.html"
     },
     {
+      "id": "hdg-background-zodiacman",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "background",
+      "title": "从白羊的头，到双鱼的脚",
+      "summary": "第二章那幅星宿人体图，在从前的医书和历书里有过许多种画法。",
+      "url": "read/hdg-background-zodiacman.html"
+    },
+    {
+      "id": "hdg-creation-snow",
+      "game": "huangdaogong",
+      "type": "journal",
+      "section": "",
+      "title": "是谁在看雪？",
+      "summary": "写到周以安，才发现我记得他哪一天做的手术，却不知道他哪天过生日。",
+      "url": "journal/hdg-creation-snow.html"
+    },
+    {
+      "id": "hdg-essay-stairs",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "story",
+      "title": "白羊遇到的两次路滑",
+      "summary": "一次在医大北门，一次在北苑五楼。两次都有人受伤，白羊给自己找的理由听起来也很像。",
+      "url": "read/hdg-essay-stairs.html"
+    },
+    {
+      "id": "hdg-profile-aries",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "白羊",
+      "summary": "姓葛，出租车司机。别人的包裹还没拆完，他已经在问，写信的人坐在哪儿。",
+      "url": "read/hdg-profile-aries.html"
+    },
+    {
       "id": "q1-name-xu-jia",
       "game": "q1",
       "type": "game",
@@ -179,6 +275,33 @@
       "title": "赵小川（铅笔）",
       "summary": "1986.11.03—2004.01.01｜热爱天文、亲手制作望舒号的少年。与朋友约好，四十岁那年仍在楼顶相见。",
       "url": "read/q2-profile-chuan.html"
+    },
+    {
+      "id": "hdg-background-staff",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "background",
+      "title": "药盒里的那根蛇杖",
+      "summary": "缠着蛇的木杖，在霁城的纸箱里见过，在世界卫生组织的会徽里也能找到。",
+      "url": "read/hdg-background-staff.html"
+    },
+    {
+      "id": "hdg-essay-reply",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "story",
+      "title": "没有寄出去，也算回过信吗？",
+      "summary": "祝妈妈早就知道该跟以安说些什么，她拿不准的是第一行该怎么写。",
+      "url": "read/hdg-essay-reply.html"
+    },
+    {
+      "id": "hdg-profile-taurus",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "老邵（金牛）",
+      "summary": "邵记粮油的老板，开了三十年店。陌生人送给他的那袋炭，连店里的价签都没撕。",
+      "url": "read/hdg-profile-taurus.html"
     },
     {
       "id": "q1-name-song",
@@ -208,6 +331,33 @@
       "url": "read/q2-profile-yiming.html"
     },
     {
+      "id": "hdg-background-mail",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "background",
+      "title": "以安的信，为什么要交给郑老师？",
+      "summary": "写「您好」的时候，连读这封信的人是爸爸还是妈妈，以安都不知道。",
+      "url": "read/hdg-background-mail.html"
+    },
+    {
+      "id": "hdg-essay-door",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "story",
+      "title": "门里面的周以安",
+      "summary": "三个结局里，有两次祝遥得偿所愿，听见的都是九十六下。",
+      "url": "read/hdg-essay-door.html"
+    },
+    {
+      "id": "hdg-profile-gemini",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "简宁（双子）",
+      "summary": "录有声书的姑娘。暴雪那晚，她特别想听听大家说话的声音。",
+      "url": "read/hdg-profile-gemini.html"
+    },
+    {
       "id": "q1-name-he-man",
       "game": "q1",
       "type": "game",
@@ -235,6 +385,24 @@
       "url": "read/q2-profile-mile.html"
     },
     {
+      "id": "hdg-essay-chair",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "story",
+      "title": "双鱼那一席，原来该留给谁",
+      "summary": "群里发言最多的几个人都不知道双鱼姓什么。倒是一群周六来上课的小朋友，一直知道她是谁。",
+      "url": "read/hdg-essay-chair.html"
+    },
+    {
+      "id": "hdg-profile-cancer",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "巨蟹阿姨",
+      "summary": "快五十岁，住在杏林小区。大厅里的人年纪有大有小，她张口都叫孩子。",
+      "url": "read/hdg-profile-cancer.html"
+    },
+    {
       "id": "q1-poem-05",
       "game": "q1",
       "type": "game",
@@ -260,6 +428,24 @@
       "title": "白露（白露为霜）",
       "summary": "1986.09.08 出生｜从小立志当医生，后来成为急诊科医生，始终记得少年宫门前的那几秒。",
       "url": "read/q2-profile-bailu.html"
+    },
+    {
+      "id": "hdg-essay-watch",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "story",
+      "title": "双子临走前的那声「对不起」",
+      "summary": "只剩三盏灯的时候，最怕没人陪她说话的双子，先把手表摘了下来。",
+      "url": "read/hdg-essay-watch.html"
+    },
+    {
+      "id": "hdg-profile-virgo",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "处女",
+      "summary": "大厅里那张心率表的制表人。每十分钟看一遍星盘，每半小时给大家留一行记录。",
+      "url": "read/hdg-profile-virgo.html"
     },
     {
       "id": "q1-poem-06",
@@ -298,6 +484,15 @@
       "url": "read/q2-profile-wang.html"
     },
     {
+      "id": "hdg-profile-libra",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "天秤",
+      "summary": "教了十一年物理的中学老师。每学期的第一堂课，他总要给学生留一道回家问父母的题。",
+      "url": "read/hdg-profile-libra.html"
+    },
+    {
       "id": "q1-poem-07",
       "game": "q1",
       "type": "game",
@@ -323,6 +518,15 @@
       "title": "周桂芝",
       "summary": "1960年出生｜赵小川的母亲，赵记早点的主人，每年元旦给儿子留一碗豆浆。",
       "url": "read/q2-profile-zhou.html"
+    },
+    {
+      "id": "hdg-profile-scorpio",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "小霍（天蝎）",
+      "summary": "二十九岁，跑腿骑手。住在北苑五号楼，家里那扇门上没钉号码。奶奶说，钉了漏风。",
+      "url": "read/hdg-profile-scorpio.html"
     },
     {
       "id": "q1-poem-08",
@@ -352,6 +556,15 @@
       "url": "read/q2-profile-lijing.html"
     },
     {
+      "id": "hdg-profile-sagittarius",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "射手",
+      "summary": "五十出头，戒了四年酒。入席那晚，他想为十二月九日这个好日子干一杯。",
+      "url": "read/hdg-profile-sagittarius.html"
+    },
+    {
       "id": "q1-poem-09",
       "game": "q1",
       "type": "game",
@@ -377,6 +590,15 @@
       "title": "许宁（小六）",
       "summary": "许嘉的妹妹，也是少年宫那群孩子口中的小六。成年后，她替哥哥赴了一场迟来的约。",
       "url": "read/q2-profile-xuning.html"
+    },
+    {
+      "id": "hdg-profile-capricorn",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "摩羯",
+      "summary": "二十四岁，练短道速滑。平时在大厅说不了几句话，后来大家都在等摩羯报一声到了。",
+      "url": "read/hdg-profile-capricorn.html"
     },
     {
       "id": "q1-poem-10",
@@ -406,6 +628,15 @@
       "url": "read/q2-profile-xujia.html"
     },
     {
+      "id": "hdg-profile-aquarius",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "水瓶",
+      "summary": "做过腿部血管移植。在论坛里开帖请大家晒一晒纸箱，后来给狮子发来了三张宿舍里的照片。",
+      "url": "read/hdg-profile-aquarius.html"
+    },
+    {
       "id": "q1-poem-11",
       "game": "q1",
       "type": "game",
@@ -431,6 +662,15 @@
       "title": "段明川",
       "summary": "退休刑警，先后经办七中旧案、少年宫火灾与孟凡失踪的调查。",
       "url": "read/q2-profile-duan.html"
+    },
+    {
+      "id": "hdg-profile-pisces",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "姜禾（双鱼）",
+      "summary": "禾舞蹈工作室的舞蹈老师。医院回访的十二个人里，只有她同意公开自己的名字。",
+      "url": "read/hdg-profile-pisces.html"
     },
     {
       "id": "q1-poem-12",
@@ -460,6 +700,15 @@
       "url": "read/q2-profile-chen.html"
     },
     {
+      "id": "hdg-profile-niannian",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "祝念（念念）",
+      "summary": "2002.12.12—2021.12.09｜医学院学生，祝遥的姐姐。家里的相片上，她穿了件红羽绒服，站在雪地里比了个剪刀手。",
+      "url": "read/hdg-profile-niannian.html"
+    },
+    {
       "id": "q2-profile-feng",
       "game": "q2",
       "type": "game",
@@ -467,6 +716,33 @@
       "title": "冯振邦",
       "summary": "1950年出生｜梧城少年宫原主任，曾主持千禧年的封盒仪式。",
       "url": "read/q2-profile-feng.html"
+    },
+    {
+      "id": "hdg-profile-yaoyao",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "祝遥（遥遥）",
+      "summary": "祝念的弟弟。姐姐去世后，他想知道那双重新看得见东西的眼睛给了谁。",
+      "url": "read/hdg-profile-yaoyao.html"
+    },
+    {
+      "id": "hdg-profile-mother",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "祝念的母亲",
+      "summary": "四封感谢信的收信人。她给周以安写过一封回信，一直搁在家里的针线盒里。",
+      "url": "read/hdg-profile-mother.html"
+    },
+    {
+      "id": "hdg-profile-zheng",
+      "game": "huangdaogong",
+      "type": "game",
+      "section": "people",
+      "title": "郑雯（郑老师）",
+      "summary": "霁城医大一院的移植随访护士。病友群里有人喊她郑护士，以安习惯叫她郑老师。",
+      "url": "read/hdg-profile-zheng.html"
     }
   ],
   "timeline": {

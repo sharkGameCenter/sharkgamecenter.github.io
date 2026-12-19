@@ -107,6 +107,7 @@ const Studio = (() => {
     }
     for(const a of data.articles){
       if(a.verse!==undefined&&typeof a.verse!=='string')throw Error('引用的诗稿需要是文字。');
+      if(a.references!==undefined&&(!Array.isArray(a.references)||a.references.some(r=>!Array.isArray(r)||r.length!==2||typeof r[0]!=='string'||!r[0].trim()||typeof r[1]!=='string'||!webLink(r[1]))))throw Error('请检查参考资料的名称和网址。');
       if(!a.title?.trim() || !['published','draft'].includes(a.status) || !['game','journal'].includes(a.type) || !Array.isArray(a.paragraphs) || (a.steps && (!Array.isArray(a.steps)||a.steps.length!==3)) || (a.photo&&!safeMedia(a.photo)))throw Error("请检查文章标题、正文、图片和提示层级。");
       if(a.type==='game' && !data.sections.some(s=>s.game===a.game && s.id===a.section))throw Error("这篇文章需要归入有效栏目："+a.title);
       if(a.type==='journal' && a.game && !gameExists(a.game))throw Error("手记关联的作品不存在。");
@@ -248,6 +249,37 @@ const Studio = (() => {
     }
     catalog.settings.playlist=tracks;
     catalog.contentRevision=13;
+    return catalog;
+  }
+  // Bring the library into saved workbenches without replacing a custom cover,
+  // a renamed section, or an article the author has already edited.
+  function mergeZodiacLibrary(catalog,seed,previousCover){
+    if((catalog.contentRevision||0)>=14)return catalog;
+    const bundled=seed.games.find(g=>g.id==='huangdaogong');
+    if(!bundled)return catalog;
+    const game=catalog.games.find(g=>g.id===bundled.id)||catalog.games.find(g=>g.name.trim()===bundled.name);
+    if(!game)return catalog;
+    if(!game.photo||game.photo==='content_huangdaogong_photo.png'||game.photo===previousCover){
+      game.photo=bundled.photo;
+      if(!game.alt)game.alt=bundled.alt;
+    }
+    if(game.intro==='暴雪封城的夜里，一封信和一副听诊器把你引进了「黄道宫」。十二个人以星座为名入席，每个人都收到了一件来历不明的礼物。')game.intro=bundled.intro;
+    if(game.detail==='在聊天室、论坛和手机里交叉查证。随着十二盏灯陆续熄灭，你得弄清是谁发出了邀请。')game.detail=bundled.detail;
+    const copy=item=>JSON.parse(JSON.stringify(item));
+    const ids=new Map();
+    for(const section of seed.sections.filter(s=>s.game===bundled.id&&s.introducedIn===14)){
+      const existing=catalog.sections.find(s=>s.game===game.id&&(s.id===section.id||s.name===section.name));
+      if(!existing)catalog.sections.push({...copy(section),game:game.id});
+      ids.set(section.id,existing?.id||section.id);
+    }
+    for(const item of seed.articles.filter(a=>a.game===bundled.id&&a.introducedIn===14)){
+      const section=item.type==='journal'?'':ids.get(item.section);
+      if(section===undefined)continue;
+      if(!catalog.articles.some(a=>a.id===item.id||(a.game===game.id&&a.type===item.type&&a.section===section&&a.title===item.title))){
+        catalog.articles.push({...copy(item),game:game.id,section});
+      }
+    }
+    catalog.contentRevision=14;
     return catalog;
   }
   function published(source) {
@@ -432,7 +464,8 @@ const Studio = (() => {
       const evidence=a.type==='game'&&a.photo;
       const figure=evidence?'<figure class="game-evidence"><img src="'+esc(image(a.photo))+'" alt="'+esc(a.alt)+'">'+(a.alt?'<figcaption>'+esc(a.alt)+'</figcaption>':'')+'</figure>':'';
       const prose=evidence?paragraphs(a.paragraphs.slice(0,1))+figure+paragraphs(a.paragraphs.slice(1)):paragraphs(a.paragraphs);
-      body=crumb(chain)+'<article class="reader">'+heading(title)+'<div class="byline">'+esc([d.settings.author,a.type==='journal'?a.category:chapterLabel(a)].filter(Boolean).join('　/　'))+'</div>'+(a.photo&&!evidence?'<img class="reader-art" src="'+esc(image(a.photo))+'" alt="'+esc(a.alt)+'">':'')+(a.verse?'<figure class="poem-sheet"><figcaption>林晚的原诗</figcaption><blockquote>'+esc(a.verse)+'</blockquote></figure>':'')+'<div class="prose">'+prose+'</div>'+(a.steps?'<div class="guide">'+a.steps.map((step,i)=>'<details><summary>'+['轻提示','推理过程','揭晓答案 · 含剧透'][i]+'</summary><p>'+esc(step)+'</p></details>').join('')+'</div>':'')+likes()+'<div class="article-end">'+returnLink(parent,'返回'+(a.type==='journal'?'手记目录':s.name))+(g?link('games/'+g.id,'查看作品资料库','inline-link'):'')+'</div>'+comments(route)+'</article>';
+      const references=a.references?.length?'<aside class="article-sources" aria-label="参考资料"><h2>参考资料</h2><ul>'+a.references.map(([label,url])=>'<li><a href="'+esc(webLink(url))+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a></li>').join('')+'</ul></aside>':'';
+      body=crumb(chain)+'<article class="reader">'+heading(title)+'<div class="byline">'+esc([d.settings.author,a.type==='journal'?a.category:chapterLabel(a),a.spoiler?'含剧透':''].filter(Boolean).join('　/　'))+'</div>'+(a.photo&&!evidence?'<img class="reader-art" src="'+esc(image(a.photo))+'" alt="'+esc(a.alt)+'">':'')+(a.verse?'<figure class="poem-sheet"><figcaption>林晚的原诗</figcaption><blockquote>'+esc(a.verse)+'</blockquote></figure>':'')+'<div class="prose">'+prose+'</div>'+(a.steps?'<div class="guide">'+a.steps.map((step,i)=>'<details><summary>'+['轻提示','推理过程','揭晓答案 · 含剧透'][i]+'</summary><p>'+esc(step)+'</p></details>').join('')+'</div>':'')+references+likes()+'<div class="article-end">'+returnLink(parent,'返回'+(a.type==='journal'?'手记目录':s.name))+(g?link('games/'+g.id,'查看作品资料库','inline-link'):'')+'</div>'+comments(route)+'</article>';
     }else if(route==='about'){
       title='关于我';body='<div class="about layout"><div class="about-art"><div class="art-photo"></div></div><div class="about-copy">'+heading('你好，我是 '+d.settings.author)+copyRows.map(p=>copyTag(p)).join('')+'<div class="action-row">'+link('journal','读创作手记','btn ghost')+link('contact','联系作者','btn ghost')+'</div></div></div>';
     }else if(route==='contact'){
@@ -451,7 +484,7 @@ const Studio = (() => {
     const foot='<footer><div class="wrap foot-row">'+brand+'<span>© 2026 '+esc(d.settings.author)+'</span>'+link('contact','合作联系')+'</div></footer>';
     return {title,html:'<a class="skip" href="#main">跳到正文</a>'+header+'<main id="main" tabindex="-1" data-route="'+esc(route)+'" class="wrap '+(route==='index'?'space-home':'space-inner inner-main')+'">'+body+'</main>'+foot+inbox};
   }
-  return {validate,published,routes,page,poemSectionId,articlePath,sectionPath,safeMedia,esc,json,webLink,themeControl,defaultSignature,spaceSettings,icon,albumsOf,albumPath,extras,pageCopy,musicTracks,timelineOf,timelineStages,formatTimelineDate,announcementsOf,announcementPath,mergeSecondGame,mergeSecondSong,mergeSecondJournal,mergeThirdGame,mergeZodiacRelease};
+  return {validate,published,routes,page,poemSectionId,articlePath,sectionPath,safeMedia,esc,json,webLink,themeControl,defaultSignature,spaceSettings,icon,albumsOf,albumPath,extras,pageCopy,musicTracks,timelineOf,timelineStages,formatTimelineDate,announcementsOf,announcementPath,mergeSecondGame,mergeSecondSong,mergeSecondJournal,mergeThirdGame,mergeZodiacRelease,mergeZodiacLibrary};
 })();
 
 // One audio element belongs to the window, so rendering a page never unloads it.
