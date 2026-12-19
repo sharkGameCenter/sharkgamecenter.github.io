@@ -119,8 +119,8 @@
       "game": "huangdaogong",
       "type": "game",
       "section": "background",
-      "title": "说好了十二宫，怎么多了一个蛇夫座？",
-      "summary": "星盘上的十二个位置都坐满了，蛇夫座从哪儿进来的呢？",
+      "title": "十二月的射手座和蛇夫座",
+      "summary": "平时一直说自己是射手座，怎么翻了翻黄道宫里的星历，又成了蛇夫座？",
       "url": "read/hdg-background-calendar.html"
     },
     {
@@ -128,8 +128,8 @@
       "game": "huangdaogong",
       "type": "game",
       "section": "story",
-      "title": "受了这么大一份恩情，要怎么还呢？",
-      "summary": "听懂了老邵汇款单上那四个字，射手也讲起了自己这几年的事。",
+      "title": "天蝎的跑腿费和老邵的一万块钱",
+      "summary": "小霍每个月都给一个等着做手术的孩子寄钱。要是有一个月他没寄呢？",
       "url": "read/hdg-essay-favor.html"
     },
     {
@@ -138,7 +138,7 @@
       "type": "game",
       "section": "people",
       "title": "周以安（狮子）",
-      "summary": "霁城的插画师。手术以后，他每年都给一个不知道姓名的人写信，落款始终是「一个受者」。",
+      "summary": "二十七岁，住在霁城的插画师。每年12月9日，他都托郑老师捎一封信给祝念的家人。",
       "url": "read/hdg-profile-leo.html"
     },
     {
@@ -147,7 +147,7 @@
       "type": "game",
       "section": "music",
       "title": "七十二下，九十六下",
-      "summary": "第一晚接到的那通电话，和结局里最后听到的几声心跳。",
+      "summary": "那段录音，祝遥想听多少遍都可以。五年以后，他还是想去以安家里，亲耳听上一分钟。",
       "url": "read/hdg-sound-heartbeat.html"
     },
     {
@@ -218,8 +218,8 @@
       "game": "huangdaogong",
       "type": "game",
       "section": "background",
-      "title": "从白羊的头，到双鱼的脚",
-      "summary": "第二章那幅星宿人体图，在从前的医书和历书里有过许多种画法。",
+      "title": "白羊管头，双鱼管脚",
+      "summary": "老医书上那个人，头顶上有只羊，脚底下还有两条鱼。以安进黄道宫以前，大概也想不到自己的座位是这么排出来的。",
       "url": "read/hdg-background-zodiacman.html"
     },
     {
@@ -228,7 +228,7 @@
       "type": "journal",
       "section": "",
       "title": "是谁在看雪？",
-      "summary": "写到周以安，才发现我记得他哪一天做的手术，却不知道他哪天过生日。",
+      "summary": "以安这一年又做了些什么，我可以接着往下写。轮到祝念，每次想给她添点什么，都得把时间往前推一推。",
       "url": "journal/hdg-creation-snow.html"
     },
     {
@@ -236,8 +236,8 @@
       "game": "huangdaogong",
       "type": "game",
       "section": "story",
-      "title": "白羊遇到的两次路滑",
-      "summary": "一次在医大北门，一次在北苑五楼。两次都有人受伤，白羊给自己找的理由听起来也很像。",
+      "title": "白羊还记得那根鞋带",
+      "summary": "五年前他踩过一脚刹车。五年后，他在北苑五楼推了小霍一把。两次他都提到了地上的冰。",
       "url": "read/hdg-essay-stairs.html"
     },
     {
@@ -246,7 +246,7 @@
       "type": "game",
       "section": "people",
       "title": "白羊",
-      "summary": "姓葛，出租车司机。别人的包裹还没拆完，他已经在问，写信的人坐在哪儿。",
+      "summary": "姓葛，在霁城开出租车。五年前，祝念出事的那天晚上，开车经过医大北门的人就是他。",
       "url": "read/hdg-profile-aries.html"
     },
     {
@@ -281,8 +281,8 @@
       "game": "huangdaogong",
       "type": "game",
       "section": "background",
-      "title": "药盒里的那根蛇杖",
-      "summary": "缠着蛇的木杖，在霁城的纸箱里见过，在世界卫生组织的会徽里也能找到。",
+      "title": "蛇杖旁边的两滴墨",
+      "summary": "以安把药送了出去，夹在盒里的卡片却留在家里。翻过来，背面的木杖两边各有一滴墨。",
       "url": "read/hdg-background-staff.html"
     },
     {
@@ -290,8 +290,8 @@
       "game": "huangdaogong",
       "type": "game",
       "section": "story",
-      "title": "没有寄出去，也算回过信吗？",
-      "summary": "祝妈妈早就知道该跟以安说些什么，她拿不准的是第一行该怎么写。",
+      "title": "祝妈妈那封没寄出去的回信",
+      "summary": "「信你只管寄来。我每回都看。」以安后来写在第四封信里的那点顾虑，祝妈妈在年初就已经回答过了。",
       "url": "read/hdg-essay-reply.html"
     },
     {
@@ -300,7 +300,7 @@
       "type": "game",
       "section": "people",
       "title": "老邵（金牛）",
-      "summary": "邵记粮油的老板，开了三十年店。陌生人送给他的那袋炭，连店里的价签都没撕。",
+      "summary": "在霁城开了三十年粮油店的老邵，平时就住在友谊路店的后屋，窗户底下是霁江。",
       "url": "read/hdg-profile-taurus.html"
     },
     {
@@ -335,8 +335,8 @@
       "game": "huangdaogong",
       "type": "game",
       "section": "background",
-      "title": "以安的信，为什么要交给郑老师？",
-      "summary": "写「您好」的时候，连读这封信的人是爸爸还是妈妈，以安都不知道。",
+      "title": "以安的信，为什么要麻烦郑老师转交？",
+      "summary": "一连几年，郑老师都知道信是谁写的，送到了谁手里。写信和收信的两个人却连怎么称呼对方都拿不准。",
       "url": "read/hdg-background-mail.html"
     },
     {
@@ -344,8 +344,8 @@
       "game": "huangdaogong",
       "type": "game",
       "section": "story",
-      "title": "门里面的周以安",
-      "summary": "三个结局里，有两次祝遥得偿所愿，听见的都是九十六下。",
+      "title": "假如以安没有开门",
+      "summary": "要是门里面的以安是你很要好的朋友，半夜打电话来，问你这扇门开不开，你会怎么劝他？",
       "url": "read/hdg-essay-door.html"
     },
     {
@@ -354,7 +354,7 @@
       "type": "game",
       "section": "people",
       "title": "简宁（双子）",
-      "summary": "录有声书的姑娘。暴雪那晚，她特别想听听大家说话的声音。",
+      "summary": "录有声书的姑娘。手术以后，她第一次不用吸氧就能录完一整章，录的是《小王子》。",
       "url": "read/hdg-profile-gemini.html"
     },
     {
@@ -389,8 +389,8 @@
       "game": "huangdaogong",
       "type": "game",
       "section": "story",
-      "title": "双鱼那一席，原来该留给谁",
-      "summary": "群里发言最多的几个人都不知道双鱼姓什么。倒是一群周六来上课的小朋友，一直知道她是谁。",
+      "title": "周六少儿班的那个空位",
+      "summary": "姜禾出事的第二天，郑护士在病友群里说了句跟复查、吃药都没什么关系的话。",
       "url": "read/hdg-essay-chair.html"
     },
     {
@@ -399,7 +399,7 @@
       "type": "game",
       "section": "people",
       "title": "巨蟹阿姨",
-      "summary": "快五十岁，住在杏林小区。大厅里的人年纪有大有小，她张口都叫孩子。",
+      "summary": "和以安住在同一个小区。天秤叫她巨蟹姐，双子一口一个阿姨，她倒是谁都喊孩子。",
       "url": "read/hdg-profile-cancer.html"
     },
     {
@@ -435,7 +435,7 @@
       "type": "game",
       "section": "story",
       "title": "双子临走前的那声「对不起」",
-      "summary": "只剩三盏灯的时候，最怕没人陪她说话的双子，先把手表摘了下来。",
+      "summary": "有些时候，知道一个人好好地到家了，自己才睡得着。偏偏双子后来最不愿意让人知道的，就是她还好好的。",
       "url": "read/hdg-essay-watch.html"
     },
     {
@@ -444,7 +444,7 @@
       "type": "game",
       "section": "people",
       "title": "处女",
-      "summary": "大厅里那张心率表的制表人。每十分钟看一遍星盘，每半小时给大家留一行记录。",
+      "summary": "黄道宫里那张心率表是处女做的。每隔十分钟看一遍星盘，半小时往表上记一行。",
       "url": "read/hdg-profile-virgo.html"
     },
     {
@@ -489,7 +489,7 @@
       "type": "game",
       "section": "people",
       "title": "天秤",
-      "summary": "教了十一年物理的中学老师。每学期的第一堂课，他总要给学生留一道回家问父母的题。",
+      "summary": "在中学教了十一年物理。做完手术回到学校以后，每个学期的第一节课，他都会跟学生聊聊器官捐献。",
       "url": "read/hdg-profile-libra.html"
     },
     {
@@ -525,7 +525,7 @@
       "type": "game",
       "section": "people",
       "title": "小霍（天蝎）",
-      "summary": "二十九岁，跑腿骑手。住在北苑五号楼，家里那扇门上没钉号码。奶奶说，钉了漏风。",
+      "summary": "二十九岁，在霁城做跑腿骑手。天秤住的教师新村，他那天晚上一共送了两单。",
       "url": "read/hdg-profile-scorpio.html"
     },
     {
@@ -561,7 +561,7 @@
       "type": "game",
       "section": "people",
       "title": "射手",
-      "summary": "五十出头，戒了四年酒。入席那晚，他想为十二月九日这个好日子干一杯。",
+      "summary": "五十出头，做完肝移植手术以后戒了四年酒。进黄道宫的那天，他说是个好日子，想请大家陪他喝一杯。",
       "url": "read/hdg-profile-sagittarius.html"
     },
     {
@@ -597,7 +597,7 @@
       "type": "game",
       "section": "people",
       "title": "摩羯",
-      "summary": "二十四岁，练短道速滑。平时在大厅说不了几句话，后来大家都在等摩羯报一声到了。",
+      "summary": "二十四岁，短道速滑运动员。天蝎出事那天下午，摩羯从体育馆附近赶去了三公里外的北苑。",
       "url": "read/hdg-profile-capricorn.html"
     },
     {
@@ -633,7 +633,7 @@
       "type": "game",
       "section": "people",
       "title": "水瓶",
-      "summary": "做过腿部血管移植。在论坛里开帖请大家晒一晒纸箱，后来给狮子发来了三张宿舍里的照片。",
+      "summary": "在论坛里发起「纸箱里都是什么」的水瓶，后来找到了医大北校区药学院六号楼，给以安打来了一通电话。",
       "url": "read/hdg-profile-aquarius.html"
     },
     {
@@ -669,7 +669,7 @@
       "type": "game",
       "section": "people",
       "title": "姜禾（双鱼）",
-      "summary": "禾舞蹈工作室的舞蹈老师。医院回访的十二个人里，只有她同意公开自己的名字。",
+      "summary": "禾舞蹈工作室的老师。医大一院回访的十二个人里，姜禾是唯一一位同意在报道里写上自己名字的人。",
       "url": "read/hdg-profile-pisces.html"
     },
     {
@@ -705,7 +705,7 @@
       "type": "game",
       "section": "people",
       "title": "祝念（念念）",
-      "summary": "2002.12.12—2021.12.09｜医学院学生，祝遥的姐姐。家里的相片上，她穿了件红羽绒服，站在雪地里比了个剪刀手。",
+      "summary": "2002.12.12—2021.12.09｜祝遥的姐姐，在霁城读医学院。喜欢下雪天，十八岁生日那天给自己做了器官捐献志愿登记。",
       "url": "read/hdg-profile-niannian.html"
     },
     {
@@ -723,7 +723,7 @@
       "type": "game",
       "section": "people",
       "title": "祝遥（遥遥）",
-      "summary": "祝念的弟弟。姐姐去世后，他想知道那双重新看得见东西的眼睛给了谁。",
+      "summary": "祝念的弟弟，霁城医大药学院的学生。母亲在世时，他常听她念起一个陌生人寄到家里的信。",
       "url": "read/hdg-profile-yaoyao.html"
     },
     {
@@ -732,7 +732,7 @@
       "type": "game",
       "section": "people",
       "title": "祝念的母亲",
-      "summary": "四封感谢信的收信人。她给周以安写过一封回信，一直搁在家里的针线盒里。",
+      "summary": "祝念、祝遥的母亲。她把以安的信念给儿子听，自己写的那封回信，一直搁在家里的针线盒里。",
       "url": "read/hdg-profile-mother.html"
     },
     {
@@ -741,7 +741,7 @@
       "type": "game",
       "section": "people",
       "title": "郑雯（郑老师）",
-      "summary": "霁城医大一院的移植随访护士。病友群里有人喊她郑护士，以安习惯叫她郑老师。",
+      "summary": "霁城医大一院的移植随访护士。病友们都叫她郑护士，以安习惯叫她郑老师。",
       "url": "read/hdg-profile-zheng.html"
     }
   ],

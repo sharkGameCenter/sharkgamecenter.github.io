@@ -282,6 +282,30 @@ const Studio = (() => {
     catalog.contentRevision=14;
     return catalog;
   }
+  function fingerprint(value){
+    const text=JSON.stringify(value);let h=14695981039346656037n;
+    for(let i=0;i<text.length;i++)h=BigInt.asUintN(64,(h^BigInt(text.charCodeAt(i)))*1099511628211n);
+    return h.toString(16);
+  }
+  // Refresh only the fields left untouched since the first Zodiac articles.
+  function mergeZodiacProse(catalog,seed,original){
+    if((catalog.contentRevision||0)>=15||!(seed.contentRevision>=15))return catalog;
+    const work=seed.games.find(g=>g.id==='huangdaogong');
+    if(!work)return catalog;
+    const game=catalog.games.find(g=>g.id===work.id)||catalog.games.find(g=>g.name.trim()===work.name);
+    const revised=new Map(seed.articles.filter(a=>a.game===work.id).map(a=>[a.id,a]));
+    for(const a of catalog.articles){
+      const before=original[a.id],after=revised.get(a.id);
+      if(!game||a.game!==game.id||!before||!after||a.type!==after.type)continue;
+      for(const field of ['title','summary','paragraphs']){
+        if(a[field]===undefined||after[field]===undefined||fingerprint(a[field])!==before[field])continue;
+        if(field==='paragraphs'&&after.spoiler&&a.spoiler===undefined&&before.addWarning)a.spoiler=true;
+        a[field]=field==='paragraphs'?[...after[field]]:after[field];
+      }
+    }
+    catalog.contentRevision=15;
+    return catalog;
+  }
   function published(source) {
     const games=ordered(source.games.filter(g=>g.visibility==='published'));
     const ids=new Set(games.map(g=>g.id));
@@ -484,7 +508,7 @@ const Studio = (() => {
     const foot='<footer><div class="wrap foot-row">'+brand+'<span>© 2026 '+esc(d.settings.author)+'</span>'+link('contact','合作联系')+'</div></footer>';
     return {title,html:'<a class="skip" href="#main">跳到正文</a>'+header+'<main id="main" tabindex="-1" data-route="'+esc(route)+'" class="wrap '+(route==='index'?'space-home':'space-inner inner-main')+'">'+body+'</main>'+foot+inbox};
   }
-  return {validate,published,routes,page,poemSectionId,articlePath,sectionPath,safeMedia,esc,json,webLink,themeControl,defaultSignature,spaceSettings,icon,albumsOf,albumPath,extras,pageCopy,musicTracks,timelineOf,timelineStages,formatTimelineDate,announcementsOf,announcementPath,mergeSecondGame,mergeSecondSong,mergeSecondJournal,mergeThirdGame,mergeZodiacRelease,mergeZodiacLibrary};
+  return {validate,published,routes,page,poemSectionId,articlePath,sectionPath,safeMedia,esc,json,webLink,themeControl,defaultSignature,spaceSettings,icon,albumsOf,albumPath,extras,pageCopy,musicTracks,timelineOf,timelineStages,formatTimelineDate,announcementsOf,announcementPath,mergeSecondGame,mergeSecondSong,mergeSecondJournal,mergeThirdGame,mergeZodiacRelease,mergeZodiacLibrary,mergeZodiacProse,fingerprint};
 })();
 
 // One audio element belongs to the window, so rendering a page never unloads it.
