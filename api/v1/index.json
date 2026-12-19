@@ -62,12 +62,6 @@
       "url": "library/q2/music.html"
     },
     {
-      "id": "story",
-      "game": "huangdaogong",
-      "title": "人物解读",
-      "url": "library/huangdaogong/story.html"
-    },
-    {
       "id": "background",
       "game": "huangdaogong",
       "title": "背景知识",
@@ -78,12 +72,6 @@
       "game": "q1",
       "title": "名字与网名",
       "url": "library/q1/names.html"
-    },
-    {
-      "id": "music",
-      "game": "huangdaogong",
-      "title": "音乐与原声",
-      "url": "library/huangdaogong/music.html"
     },
     {
       "id": "eggs",
@@ -124,15 +112,6 @@
       "url": "read/hdg-background-calendar.html"
     },
     {
-      "id": "hdg-essay-favor",
-      "game": "huangdaogong",
-      "type": "game",
-      "section": "story",
-      "title": "天蝎的跑腿费和老邵的一万块钱",
-      "summary": "小霍每个月都给一个等着做手术的孩子寄钱。要是有一个月他没寄呢？",
-      "url": "read/hdg-essay-favor.html"
-    },
-    {
       "id": "hdg-profile-leo",
       "game": "huangdaogong",
       "type": "game",
@@ -140,15 +119,6 @@
       "title": "周以安（狮子）",
       "summary": "二十七岁，住在霁城的插画师。每年12月9日，他都托郑老师捎一封信给祝念的家人。",
       "url": "read/hdg-profile-leo.html"
-    },
-    {
-      "id": "hdg-sound-heartbeat",
-      "game": "huangdaogong",
-      "type": "game",
-      "section": "music",
-      "title": "七十二下，九十六下",
-      "summary": "那段录音，祝遥想听多少遍都可以。五年以后，他还是想去以安家里，亲耳听上一分钟。",
-      "url": "read/hdg-sound-heartbeat.html"
     },
     {
       "id": "q1-hidden-mail",
@@ -232,15 +202,6 @@
       "url": "journal/hdg-creation-snow.html"
     },
     {
-      "id": "hdg-essay-stairs",
-      "game": "huangdaogong",
-      "type": "game",
-      "section": "story",
-      "title": "白羊还记得那根鞋带",
-      "summary": "五年前他踩过一脚刹车。五年后，他在北苑五楼推了小霍一把。两次他都提到了地上的冰。",
-      "url": "read/hdg-essay-stairs.html"
-    },
-    {
       "id": "hdg-profile-aries",
       "game": "huangdaogong",
       "type": "game",
@@ -284,15 +245,6 @@
       "title": "蛇杖旁边的两滴墨",
       "summary": "以安把药送了出去，夹在盒里的卡片却留在家里。翻过来，背面的木杖两边各有一滴墨。",
       "url": "read/hdg-background-staff.html"
-    },
-    {
-      "id": "hdg-essay-reply",
-      "game": "huangdaogong",
-      "type": "game",
-      "section": "story",
-      "title": "祝妈妈那封没寄出去的回信",
-      "summary": "「信你只管寄来。我每回都看。」以安后来写在第四封信里的那点顾虑，祝妈妈在年初就已经回答过了。",
-      "url": "read/hdg-essay-reply.html"
     },
     {
       "id": "hdg-profile-taurus",
@@ -340,15 +292,6 @@
       "url": "read/hdg-background-mail.html"
     },
     {
-      "id": "hdg-essay-door",
-      "game": "huangdaogong",
-      "type": "game",
-      "section": "story",
-      "title": "假如以安没有开门",
-      "summary": "要是门里面的以安是你很要好的朋友，半夜打电话来，问你这扇门开不开，你会怎么劝他？",
-      "url": "read/hdg-essay-door.html"
-    },
-    {
       "id": "hdg-profile-gemini",
       "game": "huangdaogong",
       "type": "game",
@@ -385,15 +328,6 @@
       "url": "read/q2-profile-mile.html"
     },
     {
-      "id": "hdg-essay-chair",
-      "game": "huangdaogong",
-      "type": "game",
-      "section": "story",
-      "title": "周六少儿班的那个空位",
-      "summary": "姜禾出事的第二天，郑护士在病友群里说了句跟复查、吃药都没什么关系的话。",
-      "url": "read/hdg-essay-chair.html"
-    },
-    {
       "id": "hdg-profile-cancer",
       "game": "huangdaogong",
       "type": "game",
@@ -428,15 +362,6 @@
       "title": "白露（白露为霜）",
       "summary": "1986.09.08 出生｜从小立志当医生，后来成为急诊科医生，始终记得少年宫门前的那几秒。",
       "url": "read/q2-profile-bailu.html"
-    },
-    {
-      "id": "hdg-essay-watch",
-      "game": "huangdaogong",
-      "type": "game",
-      "section": "story",
-      "title": "双子临走前的那声「对不起」",
-      "summary": "有些时候，知道一个人好好地到家了，自己才睡得着。偏偏双子后来最不愿意让人知道的，就是她还好好的。",
-      "url": "read/hdg-essay-watch.html"
     },
     {
       "id": "hdg-profile-virgo",
